@@ -1,0 +1,9 @@
+# Siri AI / Apple Intelligence 走国外（QX 远程分流，force-policy=proxy）
+host-suffix, guzzoni.apple.com, proxy
+host-suffix, siri.apple.com, proxy
+host, api-siri-prod.apple.com, proxy
+host-suffix, smoot.apple.com, proxy
+host-suffix, apple-relay.apple.com, proxy
+host-suffix, apple-relay.cloudflare.com, proxy
+host-suffix, apple-relay.fastly-edge.com, proxy
+host-suffix, gateway.icloud.com, proxy
